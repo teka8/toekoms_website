@@ -1,4 +1,3 @@
-
 .hero {
   position: relative;
   min-height: calc(100vh - 76px);
@@ -34,7 +33,6 @@
 
   text-transform: uppercase;
 }
-
 
 .hero-title {
   max-width: 680px;
@@ -314,7 +312,6 @@
   text-decoration: none;
 }
 
-
 .statement-grid {
   display: grid;
   grid-template-columns: 1fr 0.7fr;
@@ -336,7 +333,6 @@
 .text-link:hover {
   text-decoration: underline;
 }
-
 
 .process-grid {
   display: grid;
@@ -374,7 +370,6 @@
   color: rgba(255, 255, 255, 0.78);
   line-height: 1.8;
 }
-
 
 .cta-container {
   display: flex;
@@ -483,8 +478,16 @@
 
 .visual-field-hero {
   background:
-    radial-gradient(circle at 18% 28%, rgba(255, 255, 255, 0.14), transparent 22%),
-    radial-gradient(circle at 78% 18%, rgba(255, 255, 255, 0.1), transparent 20%);
+    radial-gradient(
+      circle at 18% 28%,
+      rgba(255, 255, 255, 0.14),
+      transparent 22%
+    ),
+    radial-gradient(
+      circle at 78% 18%,
+      rgba(255, 255, 255, 0.1),
+      transparent 20%
+    );
 }
 
 .geo-ring {
@@ -594,7 +597,12 @@
   height: 140%;
   top: -20%;
   left: -45%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.14), transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.14),
+    transparent
+  );
   transform: rotate(14deg);
   animation: page-scan 9s ease-in-out infinite;
 }
@@ -688,8 +696,18 @@
 
 .visual-field-services {
   background:
-    linear-gradient(135deg, transparent 0 44%, rgba(255, 255, 255, 0.08) 44% 44.2%, transparent 44.2%),
-    linear-gradient(135deg, transparent 0 62%, rgba(255, 255, 255, 0.06) 62% 62.2%, transparent 62.2%);
+    linear-gradient(
+      135deg,
+      transparent 0 44%,
+      rgba(255, 255, 255, 0.08) 44% 44.2%,
+      transparent 44.2%
+    ),
+    linear-gradient(
+      135deg,
+      transparent 0 62%,
+      rgba(255, 255, 255, 0.06) 62% 62.2%,
+      transparent 62.2%
+    );
 }
 
 .geo-dots {
@@ -697,7 +715,10 @@
   height: 140px;
   right: 7%;
   top: 12%;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.38) 2px, transparent 2px);
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.38) 2px,
+    transparent 2px
+  );
   background-size: 24px 24px;
   opacity: 0.22;
 }
@@ -734,7 +755,11 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.18), transparent 34%);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.18),
+    transparent 34%
+  );
   opacity: 0;
   transition: opacity 260ms ease;
 }
@@ -793,9 +818,13 @@
   position: absolute;
   inset: 0 auto auto 0;
   width: 100%;
-  height: 90px;
+  height: 30px;
   pointer-events: none;
-  background: linear-gradient(165deg, rgba(255, 255, 255, 0.1) 0 46%, transparent 46.3%);
+  background: linear-gradient(
+    165deg,
+    rgba(255, 255, 255, 0.1) 0 46%,
+    transparent 46.3%
+  );
 }
 
 .visual-field-process {
@@ -822,7 +851,10 @@
 }
 
 .process-card {
-  transition: transform var(--transition), background-color var(--transition), border-color var(--transition);
+  transition:
+    transform var(--transition),
+    background-color var(--transition),
+    border-color var(--transition);
 }
 
 .process-card:hover {
@@ -852,7 +884,11 @@
   right: -90px;
   top: -120px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 255, 255, 0.18), transparent 64%);
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.18),
+    transparent 64%
+  );
 }
 
 .cta-corner {
@@ -879,7 +915,9 @@
 [data-reveal] {
   opacity: 0;
   transform: translateY(22px);
-  transition: opacity 560ms ease, transform 560ms ease;
+  transition:
+    opacity 560ms ease,
+    transform 560ms ease;
 }
 
 [data-reveal="fade-left"] {
