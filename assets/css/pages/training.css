@@ -1,0 +1,166 @@
+/* Training page */
+
+/* Offerings grid */
+.training-offerings {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+}
+
+.training-offering-card {
+  padding: 48px 40px;
+  border: 1px solid var(--color-border);
+  margin: -1px 0 0 -1px;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  transition: background 250ms ease;
+}
+
+.training-offering-card:hover {
+  background: var(--color-white);
+}
+
+.training-offering-featured {
+  background: var(--color-white);
+}
+
+.training-offering-header {
+  margin-bottom: 32px;
+}
+
+.training-offering-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius);
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 16px;
+}
+
+.training-offering-format {
+  font-family: var(--font-heading);
+  font-size: 11px;
+  color: var(--color-text-faint);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.training-offering-card h3 {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+
+.training-offering-lead {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+
+.training-offering-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px;
+  flex-grow: 1;
+}
+
+.training-offering-features li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-border-light);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+  padding-left: 20px;
+  position: relative;
+}
+
+.training-offering-features li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 17px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+
+.training-offering-features li:last-child {
+  border-bottom: none;
+}
+
+.training-offering-action {
+  padding-top: 8px;
+}
+
+/* Certification cards */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+
+.cert-card {
+  padding: 40px 36px;
+  border: 1px solid var(--color-border);
+  margin: -1px 0 0 -1px;
+  transition: background 250ms ease;
+}
+
+.cert-card:hover {
+  background: var(--color-white);
+}
+
+.cert-label {
+  font-family: var(--font-heading);
+  font-size: 11px;
+  color: var(--color-accent);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.cert-card h3 {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+
+.cert-card p {
+  font-size: 15px;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .cert-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .training-offerings {
+    grid-template-columns: 1fr;
+  }
+
+  .training-offering-card {
+    padding: 36px 28px;
+  }
+
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+}

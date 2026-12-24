@@ -1,4 +1,122 @@
-.services-grid { 
-   display: grid;
-   grid-template-columns: repeat(3,1fr);
+/* Services Hero */
+.services-hero {
+  padding: 104px 0 84px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.services-hero-content {
+  max-width: 1060px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Service Category */
+.service-category {
+  padding: 96px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Service Items Grid */
+.service-items {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+}
+
+.service-item {
+  padding: 36px 32px;
+  border: 1px solid var(--color-border);
+  margin: -1px 0 0 -1px;
+  background: transparent;
+  transition: background var(--transition);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.service-item:hover {
+  background: var(--color-white);
+}
+
+.service-item-name {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.service-item-desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.service-item-pricing {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--color-text-faint);
+  font-family: var(--font-body);
+}
+
+/* Category note (training link) */
+.service-category-note {
+  margin-top: 40px;
+  padding: 24px 32px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: transparent;
+}
+
+.service-category-note p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .services-hero {
+    padding: 72px 0 64px;
+  }
+
+  .service-category {
+    padding: 72px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-hero {
+    padding: 56px 0 48px;
+  }
+
+  .services-hero-content {
+    gap: 24px;
+  }
+
+  .service-category {
+    padding: 56px 0;
+  }
+
+  .service-items {
+    grid-template-columns: 1fr;
+  }
+
+  .service-item {
+    padding: 28px 24px;
+  }
+
+  .service-category-note {
+    padding: 20px 24px;
+  }
 }

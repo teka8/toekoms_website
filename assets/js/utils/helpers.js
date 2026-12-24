@@ -1,3 +1,5 @@
 export function toggleMenu(menu) {
-    menu.classList.toggle('active');
+  if (!menu) return;
+
+  menu.classList.toggle("active");
 }
