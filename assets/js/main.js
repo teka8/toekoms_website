@@ -186,6 +186,7 @@ function initializeContactIntake() {
     if (!statusEl) return;
     statusEl.className = `form-status-msg ${type === "error" ? "is-error" : "is-info"}`;
     statusEl.textContent = message;
+    statusEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
   };
 
   form.addEventListener("submit", async (e) => {
@@ -257,14 +258,20 @@ function initializeContactIntake() {
       return;
     }
 
+    const submitBtn = form.querySelector('button[type="submit"]');
+    if (submitBtn) submitBtn.disabled = true;
+
     try {
-      const formData = new FormData(form);
+      const payload = Object.fromEntries(new FormData(form).entries());
+      payload._replyto = emailVal;
+      payload._subject = `New project inquiry: ${selectedTopic} — ${nameEl.value.trim()}`;
       const res = await fetch(endpoint, {
         method: "POST",
-        body: formData,
-        headers: { Accept: "application/json" }
+        body: JSON.stringify(payload),
+        headers: { "Content-Type": "application/json", Accept: "application/json" }
       });
-      if (res.ok) {
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && String(data.success) === "true") {
         form.reset();
         topicButtons.forEach((b) => {
           b.classList.remove("is-active");
@@ -272,12 +279,19 @@ function initializeContactIntake() {
         });
         selectedTopic = "";
         updateChallenge();
-        showStatus("info", "Thank you. Your inquiry has been sent — you will hear back within one business day.");
+        showStatus("info", "Success — your inquiry has been sent to info@toekomsdigital.com. You will hear back within one business day.");
       } else {
-        showStatus("error", "Unable to send inquiry right now. Please email info@toekomsdigital.com.");
+        showStatus(
+          "error",
+          data.message
+            ? `Submission failed — ${data.message} Please email info@toekomsdigital.com directly.`
+            : "Submission failed — we could not send your inquiry right now. Please email info@toekomsdigital.com directly."
+        );
       }
     } catch {
-      showStatus("error", "Network error while sending inquiry. Please email info@toekomsdigital.com.");
+      showStatus("error", "Submission failed — network error while sending your inquiry. Please email info@toekomsdigital.com directly.");
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
     }
   });
 }

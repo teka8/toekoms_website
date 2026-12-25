@@ -46,7 +46,16 @@
       <section class="page-band">
         <div class="page-inner">
           <div class="contact-layout">
-            <form id="intakeForm" class="intake-card" novalidate>
+            <form
+              id="intakeForm"
+              class="intake-card"
+              data-endpoint="https://formsubmit.co/ajax/info@toekomsdigital.com"
+              novalidate
+            >
+              <input type="hidden" name="_subject" value="New project inquiry | Toekoms Digital" />
+              <input type="hidden" name="_cc" value="21melkie00@gmail.com" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
               <div style="display: flex; flex-direction: column; gap: 8px;">
                 <h2 style="font-size: 28px; letter-spacing: -0.02em;">Project intake</h2>
                 <p style="font-size: 15.5px; color: var(--text-muted);">Fields marked with an asterisk are required.</p>
