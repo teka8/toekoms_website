@@ -1,21 +1,53 @@
 :root {
-  --color-primary: #111827;
-  --color-brand-blue: #007eff;
-  --color-secondary: #006fe0;
-  --color-dark: #041a32;
-  --color-light: #ffffff;
-  --color-surface: #007eff;
-  --color-muted-surface: #007eff;
-  --color-text: rgba(255, 255, 255, 0.84);
-  --color-muted: rgba(255, 255, 255, 0.72);
-  --color-ink: #ffffff;
-  --color-accent: #007eff;
-  --color-warning: #f59e0b;
-  --color-border: rgba(255, 255, 255, 0.28);
-  --color-border-dark: rgba(255, 255, 255, 0.18);
-  --container-width: 1180px;
+  /* Core Surfaces */
+  --bg-page: #F6F4EF;
+  --bg-training: #FBF8F4;
+  --bg-surface: #FFFFFF;
+  --bg-input: #FDFCFA;
+  --bg-subtle: #EDEAE2;
+  --bg-warm-card: #FBF6F2;
+  --bg-warm-badge: #F7EDE6;
+  --bg-dark: #17191C;
+
+  /* Borders */
+  --border-light: #E2DED4;
+  --border-card: #DDD8CC;
+  --border-input: #C6C1B4;
+  --border-row: #F0EDE5;
+  --border-warm: #EBDDD2;
+  --border-warm-subtle: #EFE7DE;
+  --border-dark: #33363B;
+  --border-dark-subtle: #262A2F;
+
+  /* Typography Colors */
+  --text-primary: #17191C;
+  --text-body: #3C3A34;
+  --text-muted: #6B6A63;
+  --text-faint: #A8A49A;
+  --text-on-dark: #F6F4EF;
+  --text-on-dark-muted: #BDBBB2;
+  --text-on-dark-faint: #8F8D85;
+
+  /* Brand Accents */
+  --accent-green: #0F5C50;
+  --accent-green-hover: #0A3F37;
+  --accent-green-light: #7FB5A6;
+  --accent-green-pale: #CFE0DB;
+  --accent-rust: #C2673C;
+  --accent-rust-dark: #8A4423;
+  --accent-rust-link: #A2532C;
+
+  /* Layout & Type */
+  --container-max: 1440px;
+  --gutter-desktop: 88px;
+  --gutter-tablet: 40px;
+  --gutter-mobile: 22px;
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
   --transition: 180ms ease;
-  --font-heading: "Plus Jakarta Sans", "Saira", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-body: "Inter", "Saira", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --font-heading: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Public Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMMC Level 1 Readiness Check | Toekoms Digital</title>
+    <meta
+      name="description"
+      content="Eight plain-language questions covering the basic safeguarding requirements every defense contractor handling Federal Contract Information has to meet."
+    />
+    <link rel="canonical" href="https://toekomsdigital.com/readiness-check" />
+    <meta name="theme-color" content="#F6F4EF" />
+    <link rel="icon" type="image/svg+xml" href="/assets/images/logos/favicon.svg" />
+    <meta property="og:site_name" content="Toekoms Digital" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="CMMC Level 1 Readiness Check | Toekoms Digital" />
+    <meta
+      property="og:description"
+      content="Eight plain-language questions covering basic safeguarding requirements. No email required."
+    />
+    <meta property="og:url" content="https://toekomsdigital.com/readiness-check" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body>
+    <div id="navbar-container"></div>
+
+    <main class="page-shell">
+      <!-- Hero -->
+      <section class="page-band">
+        <div class="page-inner">
+          <div class="readiness-hero">
+            <div style="display: flex; flex-direction: column; gap: 18px;">
+              <div class="eyebrow-text" style="letter-spacing: 0.18em;">No Email Required</div>
+              <h1 style="font-size: 50px; line-height: 1.12; letter-spacing: -0.02em;">CMMC Level 1 readiness check</h1>
+              <p style="font-size: 18px; line-height: 1.65;">
+                Eight plain-language questions covering the basic safeguarding requirements every defense contractor handling Federal Contract Information has to meet. Answer honestly &mdash; the result is for you, and nothing is sent anywhere.
+              </p>
+            </div>
+
+            <aside class="readiness-why-box">
+              <div style="font-size: 15.5px; font-weight: 600; color: var(--text-primary);">Why this matters now</div>
+              <p style="font-size: 15px; line-height: 1.65;">
+                CMMC requirements began appearing in DoD contracts under the DFARS rule effective November 2025, with third-party Level 2 certification expanding through 2026 and full implementation by 2028. Assessor capacity is limited and scheduling backlogs are real.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Assessment Tool -->
+      <section id="readinessApp" class="page-band">
+        <div class="page-inner">
+          <div class="readiness-layout">
+            <div class="readiness-questions-card">
+              <h2 style="font-size: 25px; margin-bottom: 12px;">Do you currently do each of these?</h2>
+
+              <div id="readinessQuestions"></div>
+
+              <div style="padding-top: 22px;">
+                <button type="button" id="readinessReset" class="btn-secondary" style="padding: 12px 22px; border-radius: var(--radius-md); font-family: var(--font-body); font-size: 15px;">Clear answers</button>
+              </div>
+            </div>
+
+            <aside style="display: flex; flex-direction: column; gap: 22px;" aria-label="Assessment results">
+              <div class="readiness-result-card" aria-live="polite">
+                <div style="font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #9B9A92; font-weight: 600;">Your result</div>
+                <div style="display: flex; align-items: baseline; gap: 10px;">
+                  <span id="readinessYesCount" style="font-family: var(--font-heading); font-size: 64px; font-weight: 600; color: var(--bg-page); line-height: 1;">0</span>
+                  <span id="readinessTotal" style="font-size: 20px; color: #9B9A92;">of 8 met</span>
+                </div>
+                <div class="readiness-bar-track">
+                  <div id="readinessBar" class="readiness-bar-fill"></div>
+                </div>
+                <div id="readinessVerdict" style="font-size: 16px; line-height: 1.65; color: #C4C2B9;">Answer the questions to see where you stand.</div>
+                <div id="readinessNote" style="font-size: 14.5px; line-height: 1.65; color: #9B9A92; padding-top: 6px; border-top: 1px solid var(--border-dark);">Nothing answered yet.</div>
+                <div id="readinessGapsWrap" class="readiness-gaps-wrap" hidden>
+                  <div class="readiness-gaps-title">Identified gaps</div>
+                  <ul id="readinessGapsList" class="readiness-gaps-list"></ul>
+                  <button type="button" id="readinessCopyBtn" class="readiness-copy-btn">Copy summary</button>
+                </div>
+              </div>
+
+              <div style="padding: 30px; background: var(--bg-surface); border: 1px solid var(--border-light); border-radius: var(--radius-xl); display: flex; flex-direction: column; gap: 14px;">
+                <h3 style="font-size: 21px;">What a gap actually costs</h3>
+                <p style="font-size: 15px; line-height: 1.65;">Each unmet item above is a safeguarding requirement your contract may already obligate you to meet. Unmet requirements do not block you from bidding today, but they do have to be closed and documented before an assessment.</p>
+                <a id="readinessConsultLink" href="/contact?topic=Compliance+%26+CMMC" class="btn-primary" style="padding: 14px 22px; border-radius: var(--radius-md); font-size: 15.5px; margin-top: 4px;">Schedule Consultation</a>
+              </div>
+
+              <div style="padding: 24px 28px; background: var(--bg-subtle); border-radius: var(--radius-lg);">
+                <p style="font-size: 14px; line-height: 1.65; color: #4A4840;">
+                  This check is an informal self-assessment covering a subset of CMMC Level 1 practices. It is not a formal assessment, an official score, or a substitute for review by a certified assessor.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-container"></div>
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>

@@ -1,17 +1,7 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap");
 @import url("./base/reset.css");
 @import url("./base/variables.css");
 @import url("./base/typography.css");
-@import url("./base/animations.css");
-
-@import url("./layout/grid.css");
 @import url("./layout/navbar.css");
 @import url("./layout/footer.css");
-@import url("./components/buttons.css");
-@import url("./pages/home.css");
-@import url("./pages/about.css");
-@import url("./pages/services.css");
-@import url("./pages/contact.css");
-@import url("./pages/industries.css");
-@import url("./pages/certification.css");
 @import url("./design.css");
