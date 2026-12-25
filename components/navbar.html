@@ -1,47 +1,112 @@
-<nav class="navbar">
-  <div class="container navbar-container">
-    <a href="/" class="logo" aria-label="Toekoms Digital Home">
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="/" class="site-logo" aria-label="Toekoms Digital — home">
       <img
-        src="/assets/images/logos/logo4.jfif"
-        alt="Toekoms Digital Logo"
-        class="logo-image"
+        src="/assets/images/logos/toekoms-wordmark.png"
+        alt="Toekoms Digital — home"
+        width="198"
+        height="24"
       />
     </a>
-    <button
-      class="menu-toggle"
-      id="menuToggle"
-      type="button"
-      aria-label="Toggle navigation"
-      aria-expanded="false"
-    >
-      <span class="bar bar-1"></span>
-      <span class="bar bar-2"></span>
-      <span class="bar bar-3"></span>
-    </button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="/">Home</a></li>
-      <li class="nav-dropdown">
-        <a href="/about" class="nav-link-parent">
-          <span>About</span>
-          <span class="mobile-expand-icon" aria-hidden="true">+</span>
-        </a>
-        <ul class="dropdown-menu">
-          <li><a href="/about">Overview</a></li>
-          <li><a href="/about#capabilities">Capabilities</a></li>
-          <li><a href="/about#values">Our Values</a></li>
-          <li><a href="/about#events">Events</a></li>
-          <li><a href="/about#team">Join the Team</a></li>
-        </ul>
-      </li>
-      <li><a href="/services">Services</a></li>
-      <li><a href="/industries">Industries</a></li>
-      <li><a href="/shop">Shop</a></li>
-      <li><a href="/news">News</a></li>
-      <li><a href="/contact">Contact</a></li>
-      <li class="nav-mobile-cta">
-        <a href="/contact" class="mobile-cta-btn">Schedule Consultation</a>
-      </li>
-    </ul>
-    <a href="/contact" class="nav-cta">Schedule Consultation</a>
+
+    <nav class="nav-inline" aria-label="Primary navigation">
+      <a href="/" class="nav-inline-link" data-route="/">Home</a>
+      <a href="/about" class="nav-inline-link" data-route="/about">About</a>
+      <a href="/services" class="nav-inline-link" data-route="/services">Services</a>
+      <a href="/industries" class="nav-inline-link" data-route="/industries">Industries</a>
+      <a href="/training" class="nav-inline-link" data-route="/training">Training</a>
+      <a href="/readiness-check" class="nav-inline-link" data-route="/readiness-check">Readiness Check</a>
+      <a href="/contact" class="nav-inline-link" data-route="/contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="/contact" class="header-cta">Schedule Consultation</a>
+      <button
+        type="button"
+        id="menuToggle"
+        class="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="navDrawer"
+      >
+        <span class="bar bar-1"></span>
+        <span class="bar bar-2"></span>
+        <span class="bar bar-3"></span>
+      </button>
+    </div>
+
+    <nav id="navDrawer" class="nav-drawer" aria-label="Mobile navigation">
+      <a href="/" class="nav-drawer-item" data-route="/">
+        <span class="nav-drawer-num">01</span>
+        <span class="nav-drawer-label">Home</span>
+        <svg class="nav-drawer-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0F5C50" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+      <a href="/about" class="nav-drawer-item" data-route="/about">
+        <span class="nav-drawer-num">02</span>
+        <span class="nav-drawer-label">About</span>
+        <svg class="nav-drawer-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0F5C50" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+      <a href="/services" class="nav-drawer-item" data-route="/services">
+        <span class="nav-drawer-num">03</span>
+        <span class="nav-drawer-label">Services</span>
+        <svg class="nav-drawer-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0F5C50" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+      <a href="/industries" class="nav-drawer-item" data-route="/industries">
+        <span class="nav-drawer-num">04</span>
+        <span class="nav-drawer-label">Industries</span>
+        <svg class="nav-drawer-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0F5C50" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+      <a href="/training" class="nav-drawer-item" data-route="/training">
+        <span class="nav-drawer-num">05</span>
+        <span class="nav-drawer-label">Training</span>
+        <svg class="nav-drawer-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0F5C50" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+      <a href="/readiness-check" class="nav-drawer-item" data-route="/readiness-check">
+        <span class="nav-drawer-num">06</span>
+        <span class="nav-drawer-label">Readiness Check</span>
+        <svg class="nav-drawer-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0F5C50" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+      <a href="/contact" class="nav-drawer-item" data-route="/contact">
+        <span class="nav-drawer-num">07</span>
+        <span class="nav-drawer-label">Contact</span>
+        <svg class="nav-drawer-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0F5C50" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+      <a href="/contact" class="nav-drawer-mobile-cta">Schedule Consultation</a>
+    </nav>
   </div>
-</nav>
+</header>
+
+<div class="tk-marquee" aria-hidden="true">
+  <div class="tk-track">
+    <div class="tk-track-group">
+      <span>CMMC 2.0 Readiness</span><span class="tk-track-sep">&mdash;</span>
+      <span>NIST 800-171</span><span class="tk-track-sep">&mdash;</span>
+      <span>Fractional ISSM</span><span class="tk-track-sep">&mdash;</span>
+      <span>TX-RAMP Submissions</span><span class="tk-track-sep">&mdash;</span>
+      <span>Microsoft 365 Migration</span><span class="tk-track-sep">&mdash;</span>
+      <span>Workflow Automation</span><span class="tk-track-sep">&mdash;</span>
+      <span>Cloud Modernization</span><span class="tk-track-sep">&mdash;</span>
+      <span>Epic Optimization</span><span class="tk-track-sep">&mdash;</span>
+      <span>HIPAA Audit Prep</span><span class="tk-track-sep">&mdash;</span>
+      <span>QA &amp; Test Automation</span><span class="tk-track-sep">&mdash;</span>
+      <span>Section 508 Testing</span><span class="tk-track-sep">&mdash;</span>
+      <span>Wire-Fraud Prevention</span><span class="tk-track-sep">&mdash;</span>
+      <span>CompTIA Instruction</span><span class="tk-track-sep">&mdash;</span>
+    </div>
+    <div class="tk-track-group">
+      <span>CMMC 2.0 Readiness</span><span class="tk-track-sep">&mdash;</span>
+      <span>NIST 800-171</span><span class="tk-track-sep">&mdash;</span>
+      <span>Fractional ISSM</span><span class="tk-track-sep">&mdash;</span>
+      <span>TX-RAMP Submissions</span><span class="tk-track-sep">&mdash;</span>
+      <span>Microsoft 365 Migration</span><span class="tk-track-sep">&mdash;</span>
+      <span>Workflow Automation</span><span class="tk-track-sep">&mdash;</span>
+      <span>Cloud Modernization</span><span class="tk-track-sep">&mdash;</span>
+      <span>Epic Optimization</span><span class="tk-track-sep">&mdash;</span>
+      <span>HIPAA Audit Prep</span><span class="tk-track-sep">&mdash;</span>
+      <span>QA &amp; Test Automation</span><span class="tk-track-sep">&mdash;</span>
+      <span>Section 508 Testing</span><span class="tk-track-sep">&mdash;</span>
+      <span>Wire-Fraud Prevention</span><span class="tk-track-sep">&mdash;</span>
+      <span>CompTIA Instruction</span><span class="tk-track-sep">&mdash;</span>
+    </div>
+  </div>
+</div>
